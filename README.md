@@ -23,23 +23,27 @@ Full-stack developer specializing in secure microservices, enterprise ERP system
 
 #### **Senior Software Developer** | Baotec Group (Remote)
 *06/2025 – 03/2026*
-* **E-Invoicing:** Integrated PEPPOL via Flowin API; built a custom XML mapping engine (UBL 2.1) and Schematron validation, slashing document rejection rates.
-* **Infrastructure:** Authored Ansible playbooks for VPS hardening and automated S3 backups.
-* **Frontend:** Developed Angular 14+ onboarding modules with Flyway-managed SQL migrations.
-* **DevOps:** Built CI/CD pipelines with SonarQube quality gates and Nexus publishing.
+* **E-Invoicing & DSLs:** Architected a PEPPOL integration via Flowin API; engineered a custom **XML/UBL 2.1 mapping engine** with **Schematron validation** to ensure international compliance and slash document rejection rates.
+* **Full-Stack Development:** Developed modular **Angular 18** frontends utilizing **Signals** for reactive state; built robust **Java 17 / Spring Boot** microservices to handle complex multi-tenant onboarding flows and business logic.
+* **Database & DevOps:** Managed relational schema evolution using **Flyway** for automated SQL migrations; authored **Ansible** playbooks for VPS hardening and secure S3 cloud backups.
+* **CI/CD & Quality:** Established automated deployment pipelines using **GitLab CI** and **SonarQube** to enforce strict security standards and maintain high code quality across the Spring ecosystem.
 
 #### **Senior Software Developer (Freelance / Lead)** | Groupe Cephas (Remote)
 *01/2023 – 03/2025*
-* **Leadership:** Led a Scrum team of 5+ developers; managed onboarding, code reviews, and task scheduling.
-* **Microservices:** Built .NET Core microservices with JWT security and Angular Material components.
+* **Leadership:** Led a Scrum team of 2+ developers; managed onboarding, code reviews, and task scheduling.
+* **Microservices:** Built .NET Core microservices with JWT security and Angular Material components libraries.
 * **Messaging:** Integrated RabbitMQ for decoupled ERP-to-accounting communication.
 * **QA Rigor:** Maintained high-integrity test-driven workflows and oversaw full-cycle debugging for ERP modules.
 
-#### **Software Developer** | KPS SARL / Baotec Group
+#### **Software Developer** | KPS SARL (Baotec Group)
 *08/2014 – 12/2022*
-* **ERP Development:** Built 3+ modules (School, Hospital, Accounting) using Java Spring and Groovy/Grails.
-* **Full-Stack:** Created Angular SPAs, JasperReports documents, and managed Pentaho ETL processes.
-* **Architecture:** Implemented REST APIs and managed complex database migrations with Liquibase.
+* **Enterprise ERP Evolution:** Developed and maintained 3+ core modules (School, Hospital, Accounting) for the "Nkap" software suite using **Java Spring** and **Groovy/Grails**.
+* **System Integration & Middleware:** Orchestrated the integration of mission-critical middleware, including **OpenKM** for document management, **Keycloak** for SSO/IAM, and **ActiveMQ** for reliable messaging.
+* **Data Engineering & Reporting:** Implemented high-performance data aggregation systems using **Pentaho ETL** for institutional reporting and designed professional financial documents via **JasperReports**.
+* **Architecture & Migration:** Built scalable REST APIs with **Spring Data JPA** and managed version-controlled database migrations using **Flyway** and **Liquibase** across complex commercial environments.
+* **Full-Stack UI/UX:** Developed dynamic **Angular Single Page Applications (SPAs)**, creating responsive interfaces for diverse user workflows in the healthcare and education sectors.
+* **QA & Test Automation:** Established a robust testing culture by implementing **JUnit/Mockito** for the backend and **E2E tests** (Jasmine, Protractor, Selenium) to secure critical user workflows.
+* **Build & Deployment Automation:** Streamlined the delivery lifecycle by automating builds with **Maven/Gradle** and containerizing applications with **Docker** for standardized deployment on VPS environments.
 
 ---
 
@@ -47,3 +51,9 @@ Full-stack developer specializing in secure microservices, enterprise ERP system
 * **Bachelor’s in CS & Network Engineering** – Université des Montagnes (2010)
 * **CISCO CCNA** – Network Infrastructure (2012)
 * **Languages:** French (Native), English (Professional Working Proficiency)
+
+---
+
+### 📂 Featured Projects
+* **[Meals Orders](https://github.com/christaime/Meals_Orders)** – A full-stack meals order management system developed as a technical showcase. It features a type-safe **Node.js & TypeScript** backend integrated with an **Angular** and **Material Design** frontend.
+* **[Tutorial Editor](https://github.com/christaime/tutorials-edition)** – A modern content platform architected with **Angular 18** (utilizing **Signals** and **Standalone Components**) and a **Java Spring Boot** backend. The system implements robust Identity and Access Management (IAM) through **Keycloak** integration with a **PostgreSQL** database.
