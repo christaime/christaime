@@ -42,17 +42,19 @@ I'm a **Senior Full-Stack Software Engineer** with **10+ years of experience** b
 
 ## 📌 Featured Projects
 
-### [PEPPOL E-Invoicing Engine](https://github.com/christaime/peppol-ubl-mapper)
+### [PEPPOL E-Invoicing Engine](https://app.baotec.com)
 Architected a PEPPOL-compliant e-invoicing integration with custom XML/UBL 2.1 mapping and Schematron validation, ensuring full compliance with EU mandates.
 
-### [Nkap Enterprise ERP Suite](https://github.com/christaime/nkap-erp-suite)
+### [Nkap Enterprise ERP Suite](https://nkap.baotec.com)
 Multi-tenant SaaS ERP with 3+ core modules (School, Hospital, Accounting) serving institutional clients in Cameroon. Built with Java Spring Boot, Groovy/Grails, and Angular.
 
-### [.NET Core Microservices Engine](https://github.com/christaime/dotnet-erp-accounting)
-Distributed REST API microservices with JWT authentication, RabbitMQ messaging, and IIS deployment. Built with .NET Core, Entity Framework, and Angular Material.
+### [Portfolio Website – mnchristelle.vercel.app](https://mnchristelle.vercel.app/)
+My personal portfolio website built with React and TypeScript, deployed on Vercel. Showcases my experience, projects, certifications, and technical blog.
 
-### [Core Banking Budget Manager](https://github.com/christaime/banking-budget-manager)
-Banking budget management module with Java EJB3, Swing interface, and automated transaction processing.
+**Tech Stack:** React, TypeScript, Vercel
+
+[Live Demo](https://mnchristelle.vercel.app/)
+
 
 ---
 
