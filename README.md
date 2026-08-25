@@ -56,14 +56,6 @@ Banking budget management module with Java EJB3, Swing interface, and automated 
 
 ---
 
-## 📊 GitHub Stats
-
-![Christelle's GitHub stats](https://github-readme-stats.vercel.app/api?username=christaime&show_icons=true&theme=radical)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=christaime&layout=compact&theme=radical)
-
----
-
 ## 📫 Let's Connect
 
 - 💼 **LinkedIn:** [christelle-mamekem-ngueguim](https://www.linkedin.com/in/christelle-mamekem-ngueguim/)
